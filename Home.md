@@ -2,9 +2,12 @@ Welcome to the Open-Website wiki!
 This web-site is planned to be the future web-site of "https://upesopen.org/".
 The community aims to further enhance the state of open source practices and standards adoption amongst students and altogether worldwide. 
 
--->> So if we aim to encourage open source practices.
+
+-->> When we aim to encourage open source practices.
+
 -->> Why should we develop the website of open community through proprietary measures.
   
+
 This web-site is being developed with a clear aim in mind to develop a highly interactive and feature-packed design alongside being as light on the browser as possible.
 It contains various features such as advanced parallax effects, typescript.js, and effects similar to gihub's 404 error messages and many other javascript designs and features.
 
