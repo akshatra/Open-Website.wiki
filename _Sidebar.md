@@ -1,0 +1,1 @@
+![Open Logo](![symbol](https://user-images.githubusercontent.com/47113617/55240041-f6f1f900-525d-11e9-9ad7-65ebee66c8c3.png))
